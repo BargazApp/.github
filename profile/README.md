@@ -1,4 +1,4 @@
-Last Updated: December 30, 2026 at 12:37 AM PST
+Last Updated: December 30, 2026 at 12:45 AM PST
 
 # What is "Bargaz"?
 Bargaz is an independent software organization building tools for online communities and creators of many kinds. One of our most important goals is to provide detailed and easy-to-use tools. We try to not require users to pay to use our products and will only add a paywall when a feature genuinely costs enough money or has real limitations that make it difficult to offer for free.
@@ -11,7 +11,7 @@ Do note that while I am very invested in Bargaz, I do have a collection of other
 The Bargaz umbrella uses AI in various ways throughout different projects. Some projects only involved AI as a to-do list or for debugging, while others have some generated code. In general, we rely on it more for making things look good and much less for functionality.
 
 Specifically, AI usage includes:
-* Talking with AI to catch problems, think ideas out loud with feedback, and keep momentum on larger products
+* Talking with AI to catch problems, think ideas out loud with feedback, and keep momentum on larger projects
 * Creating to-do lists and summaries to help write changelog entries and public descriptions
 * Generating code, usually when the process for something is tedious, or it's late at night after a long session
 
@@ -39,10 +39,10 @@ The Bargaz Core System, unlike the other things on this list, is not a tool or r
 * Repository: https://github.com/BargazApp/Bargaz-Core-System
 * Website Home Page: https://base.bargaz.app (soon changing to https://core.bargaz.app)
 #### Copyright Licenses
-All copyright licenses are listed in a way where users can use them. They are custom-made and are worded so that you can use them to cover your work. Old versions are planned to stay on GitHub and the website as they have updates, so older versions may be revisited and used if desired.  
+All copyright licenses are listed in a way that users can use them. They are custom-made and are worded so that you can use them to cover your work. Old versions are planned to stay on GitHub and the website as they have updates, so older versions may be revisited and used if desired.  
 Note: As of today, none of the licenses have been reviewed by any formal legal team or lawyer, so use them as you will.
 ### BargazStatus
-BargazStatus is a relatively basic service that provides status updates and notifications when the status of part of Bargaz changes. This includes things like hosting BargazBot and/or the website when something is down for status changes and written updates, as well as giving notifications in a collection of places when services go up or down.
+BargazStatus is a relatively basic service that provides status updates and notifications when the status of part of Bargaz changes. This includes services like hosting a few BargazBot features, sending out update messages sent in Discord, and hosting all status-related webpages.
 * Repository: https://github.com/BargazApp/BargazStatus
 ### Other Links
 * Website Home Page: https://bargaz.app
@@ -59,8 +59,8 @@ If you are a developer who wants to help build projects, gain experience, or jus
 
 # Support and Contact Information
 General Support: support@bargaz.app
+
 Legal Support: legal@bargaz.app
-Devon's Contact:
-- finneygd@bargaz.app
-- +1 (458) 205-3705 (Text, Call, or leave a Voicemail)
+
+Devon's Contact: finneygd@bargaz.app and +1 (458) 205-3705 (Text, Call, or Leave a Voicemail)  
 Note: This number is a Google Voice number that may be removed or changed in the future, and this number is on the National Do Not Call Registry (https://donotcall.gov/)
