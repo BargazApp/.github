@@ -49,6 +49,7 @@ BargazStatus is a relatively basic service that provides status updates and noti
 * Devon's Website Home Page: https://randomwolf08.com
 * Devon's GitHub Profile: https://github.com/DevonFG
 * Devon's LinkTree: https://linktr.ee/randomwolf08
+* FAQ: https://github.com/BargazApp/.github/blob/main/FAQ.md
 
 # Joining the Team
 Right now, Bargaz is not an official business or LLC, and it does not generate any income. Because of that, any role on the team is completely unpaid.
